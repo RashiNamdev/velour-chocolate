@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="page-title">Product | Velour Chocolate</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="product.css">
+</head>
+<body>
+
+<header class="product-header">
+    <div class="container">
+        <h1>Velour Chocolate</h1>
+    </div>
+</header>
+
+<main class="product-container">
+
+    <div class="product-grid">
+
+        <!-- Left: Image -->
+        <div class="product-image-box">
+            <img id="image" src="" alt="Chocolate Product">
+        </div>
+
+        <!-- Right: Details -->
+        <div class="product-details">
+
+            <h2 id="title" class="product-title"></h2>
+            <p id="tag" class="product-tag"></p>
+
+            <p id="price" class="product-price"></p>
+
+            <p id="desc" class="product-desc"></p>
+
+            <!-- Quantity -->
+            <div class="quantity-box">
+                <button onclick="decrease()">−</button>
+                <span id="qty">1</span>
+                <button onclick="increase()">+</button>
+            </div>
+
+            <!-- Buttons -->
+            <div class="product-actions">
+                <button class="btn-gold">Add to Cart</button>
+                <button class="btn-outline">Buy Now</button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Extra Info -->
+    <div class="product-extra">
+        <h3>Why You'll Love It</h3>
+        <ul>
+            <li>Single-origin cacao from premium farms</li>
+            <li>Handcrafted in small batches</li>
+            <li>No artificial flavors or preservatives</li>
+        </ul>
+    </div>
+
+</main>
+
+<script src="product.js"></script>
+</body>
+</html>
